@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Mary’s 21st Birthday Invitation</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=UnifrakturCook:wght@700&family=Allura&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- MUSIC -->
+  <audio id="bgMusic" loop>
+    <source src="Harry-Styles-Satellite-(HipHopKit.com).mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="music-btn" id="musicBtn">
+    ♫
+  </button>
+
+  <!-- PAGE -->
+  <main class="newspaper-page">
+
+    <!-- TOP BAR -->
+    <header class="top-bar">
+      <span>SPECIAL EDITION</span>
+      <span>YOU'RE INVITED</span>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero-section" id="home">
+      <div class="ornament">❦</div>
+
+      <h1>Breaking News</h1>
+
+      <div class="subtitle-line">
+        <span></span>
+        <p>An Exclusive Celebration</p>
+        <span></span>
+      </div>
+
+      <div class="hero-grid">
+
+        <div class="hero-text">
+          <h2>Mary is<br>Turning 21</h2>
+
+          <p>
+            In the most anticipated event of the year, the fabulous Mary is officially
+            stepping into her new era. Elegant, unforgettable, and full of surprises —
+            this night will be one for the headlines.
+          </p>
+
+          <p class="italic">
+            Don’t miss your chance to be part of the celebration.
+          </p>
+
+          <div class="hashtag">
+            #MARYS21ERA
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <img src="(2) Instagram.jpg" alt="Birthday girl">
+
+          <div class="hand-note">
+            See you<br>there!
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DETAILS -->
+    <section class="details-section" id="details">
+
+      <div class="section-title">
+        <span></span>
+        <h2>The Details</h2>
+        <span></span>
+      </div>
+
+      <div class="details-grid">
+
+        <div class="detail-card">
+          <h3>Date</h3>
+          <div class="icon">▦</div>
+
+          <strong>15</strong>
+
+          <p>
+            November<br>
+            2026
+          </p>
+        </div>
+
+        <div class="detail-card">
+          <h3>Time</h3>
+          <div class="icon">◷</div>
+
+          <strong>8:00</strong>
+
+          <p>
+            PM<br>
+            Onwards
+          </p>
+        </div>
+
+        <div class="detail-card wide">
+          <h3>Location</h3>
+          <div class="icon">⌖</div>
+
+          <h4>The Ivory House</h4>
+
+          <p>
+            123 Anywhere St.<br>
+            Any City, 12345
+          </p>
+
+          <a href="https://maps.google.com" target="_blank" class="black-btn">
+            View on Map
+          </a>
+        </div>
+
+        <div class="detail-card">
+          <h3>Dress Code</h3>
+          <div class="icon">♕</div>
+
+          <h4>Old Money Glam</h4>
+
+          <p>
+            Neutrals, Pastels<br>
+            & Classic Elegance
+          </p>
+        </div>
+
+        <div class="detail-card">
+          <h3>RSVP</h3>
+          <div class="icon">✉</div>
+
+          <p>
+            Kindly RSVP<br>
+            Before
+          </p>
+
+          <strong>05</strong>
+
+          <p>November</p>
+
+          <a href="#rsvp" class="black-btn">
+            RSVP Now
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PHOTOS -->
+    <section class="photos-section" id="photos">
+
+      <div class="section-title">
+        <span></span>
+        <h2>Exclusive Photos Inside</h2>
+        <span></span>
+      </div>
+
+      <div class="photo-strip">
+        <img src="Download (12).jpg" alt="Memory photo">
+        <img src="Pinterest.jpg" alt="Memory photo">
+        <img src="Minimalist & Chic Wedding Invite Ideas.jpg" alt="Memory photo">
+        <img src="party.jpg" alt="Memory photo">
+        <img src="chi.jpg" alt="Memory photo">
+      </div>
+
+    </section>
+
+    <!-- MUSIC SECTION -->
+    <section class="soundtrack-section" id="music">
+
+      <div class="section-title">
+        <span></span>
+        <h2>The Soundtrack</h2>
+        <span></span>
+      </div>
+
+      <div class="soundtrack-box">
+
+        <div>
+          <h3>
+            A Little Song<br>
+            For The Night
+          </h3>
+
+          <p>
+            Press play and let the memories begin...
+          </p>
+        </div>
+
+        <button class="play-btn" id="playBtn">
+          Play Music ♥
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp-section" id="rsvp">
+
+      <div class="rsvp-form-box">
+
+        <h2>Send Your Response</h2>
+
+        <p>
+          We can’t wait to celebrate with you!
+        </p>
+
+        <form id="rsvpForm">
+
+          <label>Your Name</label>
+          <input type="text" placeholder="Enter your name" required>
+
+          <label>Will you be attending?</label>
+
+          <div class="radio-group">
+
+            <label>
+              <input type="radio" name="attending" required>
+              Yes, Can’t Wait!
+            </label>
+
+            <label>
+              <input type="radio" name="attending">
+              Sadly, Can’t Make It
+            </label>
+
+          </div>
+
+          <label>Leave a Message for Mary</label>
+
+          <textarea placeholder="Type your message..."></textarea>
+
+          <button type="submit" class="submit-btn">
+            Submit RSVP ♥
+          </button>
+
+        </form>
+
+        <p class="success-message" id="successMessage">
+          Your RSVP has been submitted successfully ♥
+        </p>
+
+      </div>
+
+      <div class="note-box">
+
+        <h3>A Note From Mary</h3>
+
+        <p>
+          I can’t wait to celebrate this special milestone with all of my favorite
+          people. Get ready for a night full of laughter, beautiful memories,
+          music, and unforgettable moments together.
+        </p>
+
+        <span>
+          xo, Mary
+        </span>
+
+      </div>
+
+    </section>
+
+    <!-- COUNTDOWN -->
+    <footer class="countdown-section">
+
+      <h2>Can’t Wait To See You!</h2>
+
+      <div class="countdown" id="countdown">
+
+        <div>
+          <strong id="days">00</strong>
+          <span>Days</span>
+        </div>
+
+        <div>
+          <strong id="hours">00</strong>
+          <span>Hours</span>
+        </div>
+
+        <div>
+          <strong id="minutes">00</strong>
+          <span>Minutes</span>
+        </div>
+
+        <div>
+          <strong id="seconds">00</strong>
+          <span>Seconds</span>
+        </div>
+
+      </div>
+
+      <p>
+        Made with love for Mary’s 21st era ♥
+      </p>
+
+    </footer>
+
+  </main>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
